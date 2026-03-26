@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjetas Ruta del Pato EGADE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        .card-container {
+            width: 500px;
+            height: 750px;
+            margin: 20px auto;
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            page-break-after: always;
+        }
+
+        .header-title {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .station-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.8rem;
+            color: white;
+            margin-right: 12px;
+        }
+
+        .instruction-step {
+            padding-left: 44px;
+            position: relative;
+        }
+
+        .instruction-step::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 32px;
+            bottom: -20px;
+            width: 2px;
+            background-color: #e2e8f0;
+        }
+
+        .instruction-step:last-child::before {
+            display: none;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .card-container { margin: 0; box-shadow: none; border: 1px solid #eee; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="p-10">
+
+    <div class="no-print bg-blue-900 text-white p-4 rounded-lg mb-8 text-center max-w-lg mx-auto">
+        <p class="font-bold uppercase">Kit de Facilitación: Tarjetas de Mesa</p>
+        <p class="text-xs">Imprimir en papel grueso (couché o similar) / Doble cara</p>
+    </div>
+
+    <!-- FRENTE DE LA TARJETA -->
+    <div class="card-container border-t-[12px] border-blue-900">
+        <div class="text-center mb-8">
+            <p class="text-[0.6rem] font-bold text-blue-600 tracking-[0.3em] uppercase mb-2">EGADE Business School</p>
+            <h1 class="header-title text-4xl font-black text-blue-900 leading-tight italic">MI RUTA<br>DEL PATO</h1>
+            <div class="w-16 h-1 bg-blue-900 mx-auto mt-4"></div>
+        </div>
+
+        <div class="flex-grow flex flex-col justify-center text-center px-6">
+            <div class="text-6xl mb-6">🦆</div>
+            <h2 class="text-xl font-bold text-slate-800 mb-4">Diario de una Transformación Académica</h2>
+            <p class="text-sm text-slate-500 leading-relaxed italic">
+                "En EGADE no solo gestionamos programas; lideramos experiencias transformadoras. Tu pato es el avatar de tu programa: observa cómo evoluciona a medida que profundizamos en la estrategia."
+            </p>
+        </div>
+
+        <div class="mt-8 p-4 bg-slate-50 rounded-xl border border-slate-100 text-[0.65rem] text-slate-400 font-bold uppercase tracking-widest text-center">
+            Planeación Decanato Académico 2026
+        </div>
+    </div>
+
+    <!-- REVERSO DE LA TARJETA (INSTRUCCIONES) -->
+    <div class="card-container border-t-[12px] border-emerald-600">
+        <h3 class="header-title text-xl font-black text-slate-800 uppercase mb-8 border-b pb-2">Estaciones de Vuelo</h3>
+
+        <div class="space-y-10">
+            <!-- Estación 1 -->
+            <div class="instruction-step">
+                <div class="flex items-center mb-2">
+                    <div class="station-number bg-blue-900">1</div>
+                    <h4 class="font-black text-blue-900 text-sm uppercase">Pato de Realidad (Datathon)</h4>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-[0.7rem] font-bold text-slate-700">Reflexión: ¿Qué tan sano es el "nado" de tu programa según la data histórica?</p>
+                    <p class="text-[0.65rem] text-slate-500 italic">Acción: Coloca tu pato en el "Estado Actual" del Canvas. Si los datos revelaron una brecha, dale una voz de realidad.</p>
+                </div>
+            </div>
+
+            <!-- Estación 2 -->
+            <div class="instruction-step">
+                <div class="flex items-center mb-2">
+                    <div class="station-number bg-orange-500">2</div>
+                    <h4 class="font-black text-orange-600 text-sm uppercase">Pato de Empatía (Ideaton)</h4>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-[0.7rem] font-bold text-slate-700">Reflexión: Tu pato ahora tiene voz; es la voz del alumno que pide excelencia.</p>
+                    <p class="text-[0.65rem] text-slate-500 italic">Acción: Equípalo con su "Momento Wow" y llévalo al Blueprint de Satisfacción. ¿Qué lo hará memorable?</p>
+                </div>
+            </div>
+
+            <!-- Estación 3 -->
+            <div class="instruction-step">
+                <div class="flex items-center mb-2">
+                    <div class="station-number bg-emerald-600">3</div>
+                    <h4 class="font-black text-emerald-700 text-sm uppercase">Pato de Ambición (Valueton)</h4>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-[0.7rem] font-bold text-slate-700">Reflexión: Es hora de hablar de rentabilidad y sostenibilidad. ¿Es un pato líder?</p>
+                    <p class="text-[0.65rem] text-slate-500 italic">Acción: Posiciónalo en la Brújula Estratégica. Define tu meta de contribución operativa y tu ambición 2030.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-auto pt-6 text-center border-t border-slate-100">
+            <p class="text-[0.55rem] font-black text-slate-400 uppercase tracking-[0.2em]">
+                "Al final de la jornada, tu pato no será el mismo. Tú tampoco."
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
